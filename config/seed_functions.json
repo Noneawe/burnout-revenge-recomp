@@ -1,0 +1,66 @@
+[
+ {
+  "start": "0x0023F6DC",
+  "note": "pointer from code 0x0023FC75"
+ },
+ {
+  "start": "0x0024BA67",
+  "note": "pointer from code 0x0024C4B3"
+ },
+ {
+  "start": "0x002664DE",
+  "note": "pointer from code 0x0026876C"
+ },
+ {
+  "start": "0x00266712",
+  "note": "pointer from code 0x002687EF"
+ },
+ {
+  "start": "0x0026681F",
+  "note": "pointer from code 0x00268897"
+ },
+ {
+  "start": "0x0026C60F",
+  "note": "pointer from code 0x0026E024"
+ },
+ {
+  "start": "0x0030C9B3",
+  "note": "pointer from code 0x0030C82D"
+ },
+ {
+  "start": "0x00362C20",
+  "note": "pointer from code 0x003652E6"
+ },
+ {
+  "start": "0x003886A1",
+  "note": "pointer from code 0x003890D1"
+ },
+ {
+  "start": "0x00395AD0",
+  "note": "pointer from data D3D 0x0039D310"
+ },
+ {
+  "start": "0x003A427B",
+  "note": "pointer from data XPP 0x003A3834"
+ },
+ {
+  "start": "0x003A4DF7",
+  "note": "pointer from data XPP 0x003A3798"
+ },
+ {
+  "start": "0x003A522C",
+  "note": "pointer from data XPP 0x003A37F4"
+ },
+ {
+  "start": "0x003A584B",
+  "note": "pointer from data XPP 0x003A37F0"
+ },
+ {
+  "start": "0x003A808B",
+  "note": "pointer from data XPP 0x003A3838"
+ },
+ {
+  "start": "0x003AA195",
+  "note": "pointer from data XPP 0x003A3884"
+ }
+]

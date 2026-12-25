@@ -1,0 +1,5 @@
+{"about": "Busy-wait loops lowered to RECOMP_SPIN_WAIT. Same XDK 5849 D3D8LTCG loops as Burnout 3's.", "auto": false, "sites": [
+ {"va": "0x00392820", "note": "KickOff (sub_00392800): polls bit 16 of 0x100410 until the GPU clears it."},
+ {"va": "0x003926A0", "note": "Wait-for-idle: push buffer GET against PUT."},
+ {"va": "0x00392750", "note": "Wait-for-idle, a second copy."},
+ {"va": "0x00394AB0", "note": "Wait-for-idle, a third copy."}]}
